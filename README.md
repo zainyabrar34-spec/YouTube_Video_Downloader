@@ -1,4 +1,3 @@
-# YouTube_Video_Downloader
 import yt_dlp
 
 def download_video(url):
